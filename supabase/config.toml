@@ -1,0 +1,20 @@
+project_id = "verumvine"
+
+# Edge functions are protected by the x-cron-secret header instead of a user JWT,
+# because they are called by pg_cron and a Database Webhook, not by the app.
+[functions.prayer-digest]
+verify_jwt = false
+
+[functions.push-message]
+verify_jwt = false
+
+[functions.notify-events]
+verify_jwt = false
+
+# youtube-sync checks the cron secret itself, or the signed-in admin's token
+[functions.youtube-sync]
+verify_jwt = false
+
+# site-form is called by the public website; it checks the origin and limits spam itself
+[functions.site-form]
+verify_jwt = false

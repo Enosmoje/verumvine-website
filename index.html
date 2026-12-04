@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VerumVine | Rooted in Truth. Connected in Faith.</title>
+  <meta name="description" content="VerumVine is the Christian community app for South Africa. Watch church services, pray together, find your church and connect with believers." />
+  <meta name="theme-color" content="#0A2463" />
+  <link rel="canonical" href="https://verumvine.co.za/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://verumvine.co.za/" />
+  <meta property="og:title" content="VerumVine | Rooted in Truth. Connected in Faith." />
+  <meta property="og:description" content="The Christian community app for South Africa: church services, prayer, fellowship and opportunities in one safe place." />
+  <meta property="og:image" content="https://verumvine.co.za/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="js/config.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="text-slate-800 antialiased pt-16">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
+
+  <!-- Flying angels sit behind everything (added by js/site.js) -->
+  <div id="angel-sky" class="angel-sky" aria-hidden="true"></div>
+
+  <!-- NAVIGATION (stays at the top while scrolling) -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="#home" class="flex items-center gap-2.5" aria-label="VerumVine home">
+          <img src="assets/logo.png" alt="" width="40" height="40" class="w-10 h-10 rounded-xl shadow-sm ring-2 ring-white" />
+          <span class="font-extrabold text-xl tracking-tight text-vine-navy">Verum<span class="text-vine-blue">Vine</span></span>
+        </a>
+
+        <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600" aria-label="Main">
+          <a href="#home" class="nav-link hover:text-vine-blue transition">Home</a>
+          <a href="#app-info" class="nav-link hover:text-vine-blue transition">The App</a>
+          <a href="#about" class="nav-link hover:text-vine-blue transition">About Us</a>
+          <a href="#prayers" class="nav-link hover:text-vine-blue transition">Prayers</a>
+          <a href="#partner" class="nav-link hover:text-vine-blue transition">Partner With Us</a>
+          <a href="#contact" class="px-4 py-2 rounded-lg bg-vine-blue text-white hover:bg-vine-navy shadow-sm transition">Contact Us</a>
+        </nav>
+
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-1 text-sm font-medium shadow-lg">
+      <a href="#home" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">Home</a>
+      <a href="#app-info" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">The App</a>
+      <a href="#about" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">About Us</a>
+      <a href="#prayers" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">Prayers</a>
+      <a href="#partner" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">Partner With Us</a>
+      <a href="#contact" class="mobile-link block py-2 text-vine-blue font-semibold">Contact Us</a>
+    </div>
+  </header>
+
+  <main id="main" class="relative z-10">
+
+    <!-- 1. HOME -->
+    <section id="home" class="hero relative overflow-hidden text-white py-20 lg:py-28 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-sky-100 text-xs font-semibold uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-vine-gold animate-pulse"></span>
+              Launching first in South Africa
+            </span>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+              Rooted in Truth. <br class="hidden sm:inline" />
+              <span class="text-sky-300">Connected in Faith.</span>
+            </h1>
+            <p class="text-lg text-sky-100/90 max-w-2xl leading-relaxed">
+              Welcome to <strong>VerumVine</strong>, the Christian community app built to unite believers. Watch church services, share prayer requests, build genuine Christian friendships and discover faith-aligned opportunities in one safe place.
+            </p>
+            <div class="pt-2 flex flex-col sm:flex-row gap-4">
+              <button type="button" data-open-waitlist class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-vine-gold hover:bg-amber-300 text-vine-navy font-bold text-base shadow-lg transition">
+                Join the early access waitlist
+              </button>
+              <button type="button" data-open-waitlist class="inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/25 text-white font-semibold text-base transition">
+                <svg class="w-6 h-6 text-sky-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.609 1.814L13.792 12 3.61 22.186a1.98 1.98 0 01-.61-1.434V3.248c0-.56.235-1.066.609-1.434zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1.5 1.5 0 010 2.598l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z"/>
+                </svg>
+                <span class="text-left leading-tight">
+                  <span class="block text-[10px] uppercase tracking-wider text-sky-200">Coming soon on</span>
+                  <span class="block text-sm font-bold">Google Play</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- App preview -->
+          <div class="lg:col-span-5">
+            <div class="phone-float mx-auto max-w-sm bg-slate-900 border-4 border-slate-700/80 rounded-[2.2rem] p-4 shadow-2xl">
+              <div class="bg-slate-50 text-slate-800 rounded-[1.6rem] overflow-hidden">
+                <div class="app-header px-4 py-3 flex items-center justify-center gap-2">
+                  <img src="assets/logo.png" alt="" class="w-7 h-7 rounded-lg ring-2 ring-white" />
+                  <span class="font-extrabold text-vine-navy">VerumVine</span>
+                </div>
+                <div class="p-4 space-y-3">
+                  <div class="relative bg-vine-navy rounded-xl h-32 flex flex-col items-center justify-center text-center p-3 text-white">
+                    <span class="absolute top-2 left-2 text-[10px] bg-red-600 px-2 py-0.5 rounded-full font-bold">● LIVE</span>
+                    <span class="text-xs font-semibold text-sky-300 uppercase">Sunday service</span>
+                    <p class="text-sm font-bold mt-1">Watch your church live, wherever you are</p>
+                  </div>
+                  <div class="bg-white border border-slate-200 rounded-xl p-3 shadow-sm">
+                    <div class="flex justify-between text-xs text-slate-500 mb-1">
+                      <span class="font-semibold text-vine-blue">Prayer request · Healing</span>
+                      <span>Anonymous</span>
+                    </div>
+                    <p class="text-xs text-slate-700">"Please stand with my family in prayer as my mother goes for surgery tomorrow morning."</p>
+                    <div class="mt-2.5 flex items-center justify-between">
+                      <span class="text-[11px] font-semibold text-vine-blue bg-sky-50 px-2.5 py-1 rounded-full">🙏 People are praying</span>
+                      <button type="button" data-toast="Amen! In the app, the person is told that someone prayed." class="text-[11px] font-bold text-white bg-vine-blue hover:bg-vine-navy px-3 py-1 rounded-full transition">I prayed</button>
+                    </div>
+                  </div>
+                  <div class="bg-amber-50 border border-amber-200 rounded-xl p-2.5">
+                    <div class="text-[10px] font-bold uppercase text-amber-800">Verse of the day</div>
+                    <div class="text-xs font-medium text-slate-700">A new verse every morning, right on your home screen.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. THE APP -->
+    <section id="app-info" class="py-20 section-soft scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">Everything in one app</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-vine-navy mt-2">Designed for daily Christian fellowship</h2>
+          <p class="text-slate-700 mt-3">Whether you are looking for a church in Johannesburg, Cape Town or Durban, or seeking daily encouragement, VerumVine keeps you connected.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="feature-card bg-white border border-slate-200 rounded-2xl p-6">
+            <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center text-2xl mb-4" aria-hidden="true">📺</div>
+            <h3 class="font-bold text-lg text-vine-navy">Church services</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Watch Sunday services, Bible studies and worship nights live or later, from churches across South Africa.</p>
+          </div>
+          <div class="feature-card bg-white border border-slate-200 rounded-2xl p-6">
+            <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center text-2xl mb-4" aria-hidden="true">🙏</div>
+            <h3 class="font-bold text-lg text-vine-navy">Prayer wall</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Post prayer requests anonymously and be encouraged as believers tell you they prayed.</p>
+          </div>
+          <div class="feature-card bg-white border border-slate-200 rounded-2xl p-6">
+            <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center text-2xl mb-4" aria-hidden="true">🤝</div>
+            <h3 class="font-bold text-lg text-vine-navy">Safe fellowship</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Join moderated groups, chat with friends by text or voice message, and connect with Christians who share your calling.</p>
+          </div>
+          <div class="feature-card bg-white border border-slate-200 rounded-2xl p-6">
+            <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center text-2xl mb-4" aria-hidden="true">💼</div>
+            <h3 class="font-bold text-lg text-vine-navy">Kingdom opportunities</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Find jobs, volunteering and services from churches, ministries and Christian businesses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT US -->
+    <section id="about" class="py-20 section-clear scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="space-y-5 bg-white/85 backdrop-blur-sm rounded-3xl p-8 border border-white shadow-sm">
+            <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">Our mission</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-vine-navy">Built by believers, for the Body of Christ</h2>
+            <p class="text-slate-700 leading-relaxed">
+              Inspired by John 15:5, <strong>VerumVine</strong> ("True Vine") was created to bridge the gap between Sunday gatherings and everyday life. Mainstream social networks often distract from faith; our mission is to provide a Christ-centred digital home where believers encourage one another in truth and love.
+            </p>
+            <div class="grid grid-cols-2 gap-4 pt-3">
+              <div class="bg-sky-50 p-4 rounded-xl border border-sky-100 text-center">
+                <div class="text-2xl font-extrabold text-vine-blue">100%</div>
+                <div class="text-xs text-slate-600 font-medium mt-1">Christ-centred</div>
+              </div>
+              <div class="bg-sky-50 p-4 rounded-xl border border-sky-100 text-center">
+                <div class="text-2xl font-extrabold text-vine-blue">Free</div>
+                <div class="text-xs text-slate-600 font-medium mt-1">For all believers</div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-vine-navy text-white rounded-3xl p-8 sm:p-10 shadow-xl">
+            <div class="text-vine-gold font-bold text-sm uppercase tracking-wider mb-3">Core values</div>
+            <ul class="space-y-4 text-sm sm:text-base text-sky-100">
+              <li class="flex items-start gap-3"><span class="text-vine-gold font-bold" aria-hidden="true">✓</span><span><strong class="text-white">Biblical integrity:</strong> grounded in Scripture, with respectful unity across denominations.</span></li>
+              <li class="flex items-start gap-3"><span class="text-vine-gold font-bold" aria-hidden="true">✓</span><span><strong class="text-white">Privacy and safety:</strong> we never sell your data, and every post can be reported and reviewed.</span></li>
+              <li class="flex items-start gap-3"><span class="text-vine-gold font-bold" aria-hidden="true">✓</span><span><strong class="text-white">Local empowerment:</strong> helping neighbourhood churches reach their communities online.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PRAYERS -->
+    <section id="prayers" class="py-20 section-soft scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">Prayer wall preview</span>
+            <h2 class="text-3xl font-extrabold text-vine-navy mt-1">Stand together in prayer</h2>
+            <p class="text-slate-600 mt-1 text-sm">Examples of how prayer requests look in the app.</p>
+          </div>
+          <button type="button" data-open-waitlist class="self-start md:self-auto px-5 py-2.5 rounded-xl bg-white text-vine-blue hover:bg-sky-50 font-semibold text-sm border border-sky-200 transition">
+            + Post a prayer request in the app
+          </button>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex justify-between items-center text-xs text-slate-500 mb-3">
+                <span class="font-semibold text-vine-blue bg-sky-100/80 px-2.5 py-0.5 rounded-full">Provision &amp; work</span>
+                <span>Pretoria, GP</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed">"Trusting God for a breakthrough in my job search after six months of waiting. Praying for peace and open doors."</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-600"><span data-count>42</span> praying</span>
+              <button type="button" data-pray class="px-3.5 py-1.5 rounded-lg bg-vine-blue hover:bg-vine-navy text-white text-xs font-semibold transition">🙏 I prayed</button>
+            </div>
+          </article>
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex justify-between items-center text-xs text-slate-500 mb-3">
+                <span class="font-semibold text-vine-blue bg-sky-100/80 px-2.5 py-0.5 rounded-full">Youth &amp; revival</span>
+                <span>Cape Town, WC</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed">"Praying for our youth camp this weekend, that young people encounter Jesus in a real, lasting way."</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-600"><span data-count>68</span> praying</span>
+              <button type="button" data-pray class="px-3.5 py-1.5 rounded-lg bg-vine-blue hover:bg-vine-navy text-white text-xs font-semibold transition">🙏 I prayed</button>
+            </div>
+          </article>
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex justify-between items-center text-xs text-slate-500 mb-3">
+                <span class="font-semibold text-vine-blue bg-sky-100/80 px-2.5 py-0.5 rounded-full">Family &amp; healing</span>
+                <span>Durban, KZN</span>
+              </div>
+              <p class="text-sm text-slate-700 leading-relaxed">"Thanking God for my father's steady recovery! Please continue praying for full strength to return."</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-600"><span data-count>91</span> praying</span>
+              <button type="button" data-pray class="px-3.5 py-1.5 rounded-lg bg-vine-blue hover:bg-vine-navy text-white text-xs font-semibold transition">🙏 I prayed</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PARTNER WITH US -->
+    <section id="partner" class="py-20 section-clear scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 shadow-sm grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-6 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">Partner with us</span>
+            <h2 class="text-3xl font-extrabold text-vine-navy">Support the VerumVine mission</h2>
+            <p class="text-slate-600 leading-relaxed">
+              Your generosity keeps VerumVine free for believers and small ministries across South Africa. Every gift helps pay for servers, video streaming and community outreach.
+            </p>
+            <ul class="text-sm text-slate-600 space-y-2">
+              <li class="flex gap-2"><span class="text-vine-blue font-bold" aria-hidden="true">1.</span>Choose an amount, or type your own.</li>
+              <li class="flex gap-2"><span class="text-vine-blue font-bold" aria-hidden="true">2.</span>Choose once-off or every month.</li>
+              <li class="flex gap-2"><span class="text-vine-blue font-bold" aria-hidden="true">3.</span>You get a personal reference and our banking details to make your gift.</li>
+            </ul>
+            <p class="text-xs text-slate-500">VerumVine is not yet a registered public benefit organisation, so gifts are not tax-deductible at this stage.</p>
+          </div>
+
+          <form id="partner-form" class="lg:col-span-6 bg-slate-50 p-5 sm:p-6 rounded-2xl border border-slate-200 space-y-5" novalidate>
+            <fieldset>
+              <legend class="text-sm font-bold text-slate-800 mb-2">Amount (ZAR)</legend>
+              <div class="grid grid-cols-4 gap-2">
+                <label class="amount-chip"><input type="radio" name="amount_choice" value="100" class="sr-only" /><span>R100</span></label>
+                <label class="amount-chip"><input type="radio" name="amount_choice" value="250" class="sr-only" checked /><span>R250</span></label>
+                <label class="amount-chip"><input type="radio" name="amount_choice" value="500" class="sr-only" /><span>R500</span></label>
+                <label class="amount-chip"><input type="radio" name="amount_choice" value="custom" class="sr-only" /><span>Other</span></label>
+              </div>
+              <div id="custom-amount-wrap" class="hidden mt-3">
+                <label for="custom-amount" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Your amount</label>
+                <div class="relative">
+                  <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-500 font-semibold">R</span>
+                  <input id="custom-amount" name="custom_amount" type="number" inputmode="numeric" min="10" max="1000000" step="1" placeholder="e.g. 150" class="field pl-8" />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend class="text-sm font-bold text-slate-800 mb-2">How often?</legend>
+              <div class="grid grid-cols-2 gap-2">
+                <label class="amount-chip"><input type="radio" name="frequency" value="once" class="sr-only" checked /><span>Once-off</span></label>
+                <label class="amount-chip"><input type="radio" name="frequency" value="monthly" class="sr-only" /><span>Every month</span></label>
+              </div>
+            </fieldset>
+
+            <div class="grid sm:grid-cols-2 gap-3">
+              <div>
+                <label for="partner-name" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Full name</label>
+                <input id="partner-name" name="name" type="text" required maxlength="100" autocomplete="name" class="field" />
+              </div>
+              <div>
+                <label for="partner-email" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Email</label>
+                <input id="partner-email" name="email" type="email" required maxlength="200" autocomplete="email" class="field" />
+              </div>
+            </div>
+            <label class="flex items-start gap-2 text-xs text-slate-600">
+              <input type="checkbox" name="consent" required class="mt-0.5 rounded border-slate-300" />
+              <span>VerumVine may keep my details to record my gift and contact me about it. See our <a href="privacy.html" class="underline text-vine-blue">Privacy Policy</a>.</span>
+            </label>
+            <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button type="submit" class="w-full py-3 rounded-xl bg-vine-blue hover:bg-vine-navy text-white font-bold text-sm shadow transition disabled:opacity-60">
+              <span data-label>Continue – R250 once-off</span>
+            </button>
+            <p class="form-error hidden text-sm text-red-600" role="alert"></p>
+          </form>
+        </div>
+
+        <!-- What to do next (shown after the pledge form) -->
+        <div id="partner-result" class="hidden bg-white rounded-3xl border-2 border-vine-gold p-6 sm:p-10 shadow-lg max-w-3xl mx-auto" tabindex="-1" aria-live="polite"></div>
+
+        <!-- 6. FUNDRAISING – coming soon -->
+        <div id="fundraising" class="scroll-mt-24 bg-white/90 border border-slate-200 rounded-3xl p-8 text-center max-w-3xl mx-auto shadow-sm">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-sky-100 text-vine-blue text-xs font-bold uppercase tracking-wider">
+            <span class="w-2 h-2 rounded-full bg-vine-blue animate-pulse"></span>
+            Coming soon
+          </span>
+          <h2 class="text-2xl font-extrabold text-vine-navy mt-3">Community fundraising</h2>
+          <p class="text-slate-600 mt-2">Church-verified fundraising for missions, relief and outreach is on its way.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section id="contact" class="py-20 section-soft scroll-mt-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">Get in touch</span>
+          <h2 class="text-3xl font-extrabold text-vine-navy mt-1">Register your church or say hello</h2>
+          <p class="text-slate-700 mt-2">Have questions, or want to bring your church onto VerumVine before launch? Send us a message.</p>
+        </div>
+        <form id="contact-form" class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-5 shadow-sm" novalidate>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="contact-name" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Full name</label>
+              <input id="contact-name" name="name" type="text" required maxlength="100" autocomplete="name" placeholder="e.g. Thabo Mokoena" class="field" />
+            </div>
+            <div>
+              <label for="contact-email" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Email address</label>
+              <input id="contact-email" name="email" type="email" required maxlength="200" autocomplete="email" placeholder="you@example.co.za" class="field" />
+            </div>
+          </div>
+          <div>
+            <label for="contact-type" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">What is it about?</label>
+            <select id="contact-type" name="inquiry_type" class="field">
+              <option>General enquiry</option>
+              <option>Church or ministry onboarding</option>
+              <option>Partnership and sponsorship</option>
+              <option>Prayer and support</option>
+            </select>
+          </div>
+          <div>
+            <label for="contact-message" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Message</label>
+            <textarea id="contact-message" name="message" rows="4" required maxlength="3000" placeholder="How can we serve you?" class="field"></textarea>
+          </div>
+          <label class="flex items-start gap-2 text-xs text-slate-600">
+            <input type="checkbox" name="consent" required class="mt-0.5 rounded border-slate-300" />
+            <span>VerumVine may keep my details to reply to this message. See our <a href="privacy.html" class="underline text-vine-blue">Privacy Policy</a>.</span>
+          </label>
+          <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button type="submit" class="w-full sm:w-auto px-8 py-3 rounded-xl bg-vine-blue hover:bg-vine-navy text-white font-bold text-sm shadow transition disabled:opacity-60"><span data-label>Send message</span></button>
+          <p class="form-error hidden text-sm text-red-600" role="alert"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="relative z-10 bg-vine-navy text-sky-100/80 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <div class="flex items-center gap-2">
+        <img src="assets/logo.png" alt="" class="w-8 h-8 rounded-lg" />
+        <span class="font-bold text-white">VerumVine</span>
+        <span class="text-sky-300/50">|</span>
+        <span>South Africa</span>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="Legal">
+        <a href="privacy.html" class="hover:text-white">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-white">Terms of Use</a>
+        <a href="delete-account.html" class="hover:text-white">Delete your account</a>
+      </nav>
+      <p class="text-xs text-sky-200/60">&copy; <span data-year>2026</span> VerumVine. Rooted in Truth. Connected in Faith.</p>
+    </div>
+  </footer>
+
+  <!-- EARLY ACCESS WAITLIST -->
+  <div id="waitlist-modal" class="hidden fixed inset-0 z-[70] bg-slate-950/70 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="waitlist-title">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative">
+      <button type="button" data-close-waitlist class="absolute top-3 right-4 text-slate-400 hover:text-slate-700 text-2xl font-bold" aria-label="Close">&times;</button>
+      <span class="inline-block px-3 py-1 rounded-full bg-sky-100 text-vine-blue text-xs font-bold uppercase mb-3">Early access</span>
+      <h3 id="waitlist-title" class="text-2xl font-extrabold text-vine-navy">Join the VerumVine waitlist</h3>
+      <p class="text-sm text-slate-600 mt-1.5">Be among the first to get your invite when we launch on Google Play.</p>
+      <form id="waitlist-form" class="mt-5 space-y-4" novalidate>
+        <div>
+          <label for="wl-name" class="block text-xs font-bold uppercase text-slate-700 mb-1">Your name</label>
+          <input id="wl-name" name="name" type="text" required maxlength="100" autocomplete="name" class="field" />
+        </div>
+        <div>
+          <label for="wl-email" class="block text-xs font-bold uppercase text-slate-700 mb-1">Email address</label>
+          <input id="wl-email" name="email" type="email" required maxlength="200" autocomplete="email" class="field" />
+        </div>
+        <label class="flex items-start gap-2 text-xs text-slate-600">
+          <input type="checkbox" name="consent" required class="mt-0.5 rounded border-slate-300" />
+          <span>Email me when VerumVine launches. See our <a href="privacy.html" class="underline text-vine-blue">Privacy Policy</a>.</span>
+        </label>
+        <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button type="submit" class="w-full py-3 rounded-xl bg-vine-blue hover:bg-vine-navy text-white font-bold text-sm shadow transition disabled:opacity-60"><span data-label>Reserve my spot</span></button>
+        <p class="form-error hidden text-sm text-red-600" role="alert"></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast-container" class="fixed bottom-5 right-5 left-5 sm:left-auto z-[80] space-y-2 pointer-events-none" aria-live="polite"></div>
+</body>
+</html>

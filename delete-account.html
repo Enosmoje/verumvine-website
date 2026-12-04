@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete your account | VerumVine</title>
+  <meta name="description" content="How to delete your VerumVine account and data." />
+  <meta name="theme-color" content="#0A2463" />
+  <link rel="canonical" href="https://verumvine.co.za/delete-account" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="js/config.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body class="text-slate-800 antialiased pt-16">
+  <div id="angel-sky" class="angel-sky" aria-hidden="true"></div>
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 flex justify-between items-center h-16">
+      <a href="./" class="flex items-center gap-2.5" aria-label="VerumVine home">
+        <img src="assets/logo.png" alt="" width="40" height="40" class="w-10 h-10 rounded-xl shadow-sm ring-2 ring-white" />
+        <span class="font-extrabold text-xl tracking-tight text-vine-navy">Verum<span class="text-vine-blue">Vine</span></span>
+      </a>
+      <a href="./" class="text-sm font-semibold text-vine-blue hover:text-vine-navy">← Back to home</a>
+    </div>
+  </header>
+  <main class="relative z-10 py-10 sm:py-14 px-4">
+    <article class="max-w-4xl mx-auto bg-white/95 rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-10">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-vine-navy">Delete your VerumVine account</h1>
+<p class="text-slate-700 mt-4 leading-relaxed">You can delete your account and all your data at any time.</p>
+<div class="legal">
+<h2>The quickest way: in the app</h2>
+<ol>
+<li>Open VerumVine and go to <strong>Profile</strong>.</li>
+<li>Tap <strong>Delete my account</strong> and confirm.</li>
+</ol>
+<p>Your account is deleted straight away.</p>
+<h2>What is deleted</h2>
+<p>Your profile and photo, prayer requests, messages (including voice messages), friendships, group memberships, job posts and push-notification settings are deleted immediately. Copies in our database provider's backups are overwritten within 30 days. We may keep a limited record only where the law requires it, or to deal with a report of serious abuse. Read more in our <a href="privacy.html">Privacy Policy</a>.</p>
+<h2>Can't open the app?</h2>
+<p>Send us a request below, using the email address on your VerumVine account. We will confirm with you by email and delete your account within 30 days.</p>
+</div>
+<form id="deletion-form" class="mt-6 bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-4" novalidate>
+  <div>
+    <label for="del-email" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Email address on your account</label>
+    <input id="del-email" name="email" type="email" required maxlength="200" autocomplete="email" class="field" />
+  </div>
+  <div>
+    <label for="del-name" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Your name (optional)</label>
+    <input id="del-name" name="name" type="text" maxlength="100" autocomplete="name" class="field" />
+  </div>
+  <div>
+    <label for="del-message" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Anything we should know? (optional)</label>
+    <textarea id="del-message" name="message" rows="3" maxlength="3000" class="field"></textarea>
+  </div>
+  <label class="flex items-start gap-2 text-xs text-slate-600">
+    <input type="checkbox" name="consent" required class="mt-0.5 rounded border-slate-300" />
+    <span>I understand that deleting my account cannot be undone.</span>
+  </label>
+  <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <button type="submit" class="w-full sm:w-auto px-8 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm shadow transition disabled:opacity-60"><span data-label>Request account deletion</span></button>
+  <p class="form-error hidden text-sm text-red-600" role="alert"></p>
+</form>
+<div id="deletion-done" class="hidden mt-6 bg-green-50 border border-green-200 rounded-2xl p-6" role="status">
+  <p class="font-bold text-green-800">We have received your request.</p>
+  <p class="text-green-800 mt-1 text-sm">We will email you to confirm, then delete your account within 30 days.</p>
+</div>
+    </article>
+  </main>
+  <footer class="relative z-10 bg-vine-navy text-sky-100/80 py-8">
+    <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm">
+      <nav class="flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="Legal">
+        <a href="privacy.html" class="hover:text-white">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-white">Terms of Use</a>
+        <a href="delete-account.html" class="hover:text-white">Delete your account</a>
+      </nav>
+      <p class="text-xs text-sky-200/60">&copy; <span data-year>2026</span> VerumVine</p>
+    </div>
+  </footer>
+  <div id="toast-container" class="fixed bottom-5 right-5 left-5 sm:left-auto z-[80] space-y-2 pointer-events-none" aria-live="polite"></div>
+</body>
+</html>
