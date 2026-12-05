@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>VerumVine blog</title>
+  <link>https://verumvine.co.za/blog/</link>
+  <description>Faith, family and Christian community in South Africa.</description>
+  <language>en-za</language>
+  <item>
+    <title>Why VerumVine matters for the Christian family in South Africa</title>
+    <link>https://verumvine.co.za/blog/christian-family-app-south-africa.html</link>
+    <guid>https://verumvine.co.za/blog/christian-family-app-south-africa.html</guid>
+    <pubDate>Sat, 05 Dec 2026 08:00:00 -0000</pubDate>
+    <description>Busy lives, family far from home and noisy social media make growing in faith hard. See how VerumVine helps Christian families stay rooted together.</description>
+  </item>
+  <item>
+    <title>The power of praying together: inside the VerumVine prayer wall</title>
+    <link>https://verumvine.co.za/blog/the-power-of-praying-together.html</link>
+    <guid>https://verumvine.co.za/blog/the-power-of-praying-together.html</guid>
+    <pubDate>Sat, 05 Dec 2026 08:00:00 -0000</pubDate>
+    <description>Share a prayer request anonymously, pray for others and know when people have prayed for you. Inside the VerumVine prayer wall.</description>
+  </item>
+  <item>
+    <title>New to faith or looking for a church? How VerumVine helps you find your spiritual home</title>
+    <link>https://verumvine.co.za/blog/find-a-church-in-south-africa.html</link>
+    <guid>https://verumvine.co.za/blog/find-a-church-in-south-africa.html</guid>
+    <pubDate>Sat, 05 Dec 2026 08:00:00 -0000</pubDate>
+    <description>New in town, new to faith or coming back to church? See how VerumVine helps you find a church near you, watch a service first and get connected.</description>
+  </item>
+</channel>
+</rss>

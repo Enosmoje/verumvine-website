@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://verumvine.co.za/sitemap.xml
