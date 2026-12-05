@@ -3,24 +3,190 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VerumVine | Rooted in Truth. Connected in Faith.</title>
-  <meta name="description" content="VerumVine is the Christian community app for South Africa. Watch church services, pray together, find your church and connect with believers." />
+  <title>VerumVine – Christian Community App for South Africa</title>
+  <meta name="description" content="Watch church services live, share prayer requests, find a church and connect with believers. VerumVine is the free Christian community app for South Africa." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Enos Mojela" />
   <meta name="theme-color" content="#0A2463" />
   <link rel="canonical" href="https://verumvine.co.za/" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://verumvine.co.za/" />
-  <meta property="og:title" content="VerumVine | Rooted in Truth. Connected in Faith." />
-  <meta property="og:description" content="The Christian community app for South Africa: church services, prayer, fellowship and opportunities in one safe place." />
+  <meta property="og:site_name" content="VerumVine" />
+  <meta property="og:locale" content="en_ZA" />
+  <meta property="og:title" content="VerumVine – Christian Community App for South Africa" />
+  <meta property="og:description" content="Church services, a prayer wall, fellowship groups and Christian opportunities in one safe, free app for South African believers." />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VerumVine – Rooted in Truth. Connected in Faith." />
   <meta property="og:image" content="https://verumvine.co.za/assets/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+  <link rel="alternate" type="application/rss+xml" title="VerumVine blog" href="/blog/feed.xml" />
   <link rel="stylesheet" href="assets/styles.css" />
   <script src="js/config.js" defer></script>
   <script src="js/site.js" defer></script>
+<!--SCHEMA-->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://verumvine.co.za/#organization",
+   "name": "VerumVine",
+   "url": "https://verumvine.co.za/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://verumvine.co.za/assets/logo.png",
+    "width": 192,
+    "height": 192
+   },
+   "slogan": "Rooted in Truth. Connected in Faith.",
+   "description": "VerumVine is a free Christian community app for South Africa: church services, prayer requests, fellowship groups and Christian opportunities in one safe place.",
+   "email": "emojela@yahoo.com",
+   "founder": {
+    "@type": "Person",
+    "name": "Enos Mojela"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "South Africa"
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "emojela@yahoo.com",
+    "areaServed": "ZA",
+    "availableLanguage": [
+     "English"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://verumvine.co.za/#website",
+   "name": "VerumVine",
+   "url": "https://verumvine.co.za/",
+   "inLanguage": "en-ZA",
+   "publisher": {
+    "@id": "https://verumvine.co.za/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://verumvine.co.za/#webpage",
+   "url": "https://verumvine.co.za/",
+   "name": "VerumVine – Christian Community App for South Africa",
+   "inLanguage": "en-ZA",
+   "isPartOf": {
+    "@id": "https://verumvine.co.za/#website"
+   },
+   "about": {
+    "@id": "https://verumvine.co.za/#app"
+   },
+   "primaryImageOfPage": "https://verumvine.co.za/assets/og-image.jpg"
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://verumvine.co.za/#app",
+   "name": "VerumVine",
+   "url": "https://verumvine.co.za/",
+   "operatingSystem": "Android",
+   "applicationCategory": "SocialNetworkingApplication",
+   "description": "Watch church services live, share prayer requests, join church groups and connect with believers across South Africa.",
+   "image": "https://verumvine.co.za/assets/logo.png",
+   "inLanguage": "en-ZA",
+   "countriesSupported": "ZA",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "ZAR"
+   },
+   "publisher": {
+    "@id": "https://verumvine.co.za/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://verumvine.co.za/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is VerumVine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "VerumVine is a free Christian community app for South Africa. In one safe place you can watch church services live or later, share prayer requests, join church groups, make Christian friends and find jobs and opportunities from churches, ministries and Christian businesses."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is VerumVine free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. VerumVine is free for every believer and every church. You can choose to support the mission with a once-off or monthly gift, but you never have to."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When can I download VerumVine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "VerumVine is launching first in South Africa on Android, through Google Play. Join the early access waitlist on this page and we will email you as soon as it is available."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I watch my church's services on VerumVine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Churches can stream services live from YouTube, Facebook or their own video system, and can connect their YouTube channel so new sermons appear in the app automatically. You can watch live or catch up later."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are prayer requests anonymous?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, prayer requests are anonymous by default. You choose who can see each request: everyone on VerumVine, only your church, or only one of your groups. When people pray, you are told that someone prayed for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is VerumVine safe for young people?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Members must be 13 or older, and Connect, where people meet and message new friends, is only for adults aged 18 and over. Every post, profile and message can be reported, group leaders approve who joins their groups, and content reported by several people is hidden until our team has reviewed it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can my church join VerumVine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Send us a message using the contact form on this page and choose 'Church or ministry onboarding'. We will help you set up your church page, share your services and invite your congregation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I delete my VerumVine account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the app, go to Profile and tap Delete my account. If you cannot use the app, use the request form on our Delete your account page."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+<!--/SCHEMA-->
 </head>
 <body class="text-slate-800 antialiased pt-16">
   <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
@@ -43,6 +209,7 @@
           <a href="#about" class="nav-link hover:text-vine-blue transition">About Us</a>
           <a href="#prayers" class="nav-link hover:text-vine-blue transition">Prayers</a>
           <a href="#partner" class="nav-link hover:text-vine-blue transition">Partner With Us</a>
+          <a href="blog/" class="hover:text-vine-blue transition">Blog</a>
           <a href="#contact" class="px-4 py-2 rounded-lg bg-vine-blue text-white hover:bg-vine-navy shadow-sm transition">Contact Us</a>
         </nav>
 
@@ -60,6 +227,7 @@
       <a href="#about" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">About Us</a>
       <a href="#prayers" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">Prayers</a>
       <a href="#partner" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">Partner With Us</a>
+      <a href="blog/" class="mobile-link block py-2 text-slate-700 hover:text-vine-blue">Blog</a>
       <a href="#contact" class="mobile-link block py-2 text-vine-blue font-semibold">Contact Us</a>
     </div>
   </header>
@@ -76,11 +244,12 @@
               Launching first in South Africa
             </span>
             <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+              <span class="block text-base sm:text-lg font-bold uppercase tracking-wider text-vine-gold mb-3">The Christian community app for South Africa</span>
               Rooted in Truth. <br class="hidden sm:inline" />
               <span class="text-sky-300">Connected in Faith.</span>
             </h1>
             <p class="text-lg text-sky-100/90 max-w-2xl leading-relaxed">
-              Welcome to <strong>VerumVine</strong>, the Christian community app built to unite believers. Watch church services, share prayer requests, build genuine Christian friendships and discover faith-aligned opportunities in one safe place.
+              Welcome to <strong>VerumVine</strong>, the free Christian app built to unite believers across South Africa. <a href="#app-info" class="underline decoration-sky-300/60 hover:text-white">Watch church services live</a>, share prayer requests on the <a href="#prayers" class="underline decoration-sky-300/60 hover:text-white">prayer wall</a>, find a church near you and build genuine Christian friendships in one safe place.
             </p>
             <div class="pt-2 flex flex-col sm:flex-row gap-4">
               <button type="button" data-open-waitlist class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-vine-gold hover:bg-amber-300 text-vine-navy font-bold text-base shadow-lg transition">
@@ -140,19 +309,19 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-14">
           <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">Everything in one app</span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-vine-navy mt-2">Designed for daily Christian fellowship</h2>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-vine-navy mt-2">Church, prayer and Christian fellowship in one app</h2>
           <p class="text-slate-700 mt-3">Whether you are looking for a church in Johannesburg, Cape Town or Durban, or seeking daily encouragement, VerumVine keeps you connected.</p>
         </div>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div class="feature-card bg-white border border-slate-200 rounded-2xl p-6">
             <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center text-2xl mb-4" aria-hidden="true">📺</div>
-            <h3 class="font-bold text-lg text-vine-navy">Church services</h3>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Watch Sunday services, Bible studies and worship nights live or later, from churches across South Africa.</p>
+            <h3 class="font-bold text-lg text-vine-navy">Live church services</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Watch Sunday services, Bible studies and worship nights live or later, from churches across South Africa. Every church has its own page, so you can <a href="blog/find-a-church-in-south-africa.html" class="text-vine-blue underline">find a church near you</a>.</p>
           </div>
           <div class="feature-card bg-white border border-slate-200 rounded-2xl p-6">
             <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center text-2xl mb-4" aria-hidden="true">🙏</div>
-            <h3 class="font-bold text-lg text-vine-navy">Prayer wall</h3>
-            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Post prayer requests anonymously and be encouraged as believers tell you they prayed.</p>
+            <h3 class="font-bold text-lg text-vine-navy">Prayer request wall</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">Post prayer requests anonymously and be encouraged as believers tell you they prayed. <a href="blog/the-power-of-praying-together.html" class="text-vine-blue underline">How the prayer wall works</a>.</p>
           </div>
           <div class="feature-card bg-white border border-slate-200 rounded-2xl p-6">
             <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center text-2xl mb-4" aria-hidden="true">🤝</div>
@@ -161,7 +330,7 @@
           </div>
           <div class="feature-card bg-white border border-slate-200 rounded-2xl p-6">
             <div class="w-12 h-12 rounded-xl bg-sky-100 flex items-center justify-center text-2xl mb-4" aria-hidden="true">💼</div>
-            <h3 class="font-bold text-lg text-vine-navy">Kingdom opportunities</h3>
+            <h3 class="font-bold text-lg text-vine-navy">Christian jobs and opportunities</h3>
             <p class="text-sm text-slate-600 mt-2 leading-relaxed">Find jobs, volunteering and services from churches, ministries and Christian businesses.</p>
           </div>
         </div>
@@ -207,7 +376,7 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">Prayer wall preview</span>
-            <h2 class="text-3xl font-extrabold text-vine-navy mt-1">Stand together in prayer</h2>
+            <h2 class="text-3xl font-extrabold text-vine-navy mt-1">Post a prayer request and stand together in prayer</h2>
             <p class="text-slate-600 mt-1 text-sm">Examples of how prayer requests look in the app.</p>
           </div>
           <button type="button" data-open-waitlist class="self-start md:self-auto px-5 py-2.5 rounded-xl bg-white text-vine-blue hover:bg-sky-50 font-semibold text-sm border border-sky-200 transition">
@@ -339,7 +508,88 @@
       </div>
     </section>
 
-    <!-- 7. CONTACT -->
+    <!-- 7. FROM THE BLOG -->
+    <section id="blog" class="py-20 section-clear scroll-mt-16" aria-labelledby="blog-title">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">From the blog</span>
+            <h2 id="blog-title" class="text-3xl font-extrabold text-vine-navy mt-1">Faith, family and community</h2>
+          </div>
+          <a href="blog/" class="self-start md:self-auto text-sm font-bold text-vine-blue hover:text-vine-navy">All articles →</a>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+<!--BLOG_CARDS-->
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col">
+            <p class="text-xs text-slate-500"><time datetime="2026-12-05">5 December 2026</time> · 4 min read</p>
+            <h3 class="font-bold text-lg text-vine-navy mt-2 leading-snug"><a href="/blog/christian-family-app-south-africa.html" class="hover:text-vine-blue">Why VerumVine matters for the Christian family in South Africa</a></h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">Busy lives, family far from home and noisy social media make growing in faith hard. See how VerumVine helps Christian families stay rooted together.</p>
+            <a href="/blog/christian-family-app-south-africa.html" class="mt-4 text-sm font-bold text-vine-blue hover:text-vine-navy" aria-label="Read: Why VerumVine matters for the Christian family in South Africa">Read the article →</a>
+          </article>
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col">
+            <p class="text-xs text-slate-500"><time datetime="2026-12-05">5 December 2026</time> · 3 min read</p>
+            <h3 class="font-bold text-lg text-vine-navy mt-2 leading-snug"><a href="/blog/the-power-of-praying-together.html" class="hover:text-vine-blue">The power of praying together: inside the VerumVine prayer wall</a></h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">Share a prayer request anonymously, pray for others and know when people have prayed for you. Inside the VerumVine prayer wall.</p>
+            <a href="/blog/the-power-of-praying-together.html" class="mt-4 text-sm font-bold text-vine-blue hover:text-vine-navy" aria-label="Read: The power of praying together: inside the VerumVine prayer wall">Read the article →</a>
+          </article>
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col">
+            <p class="text-xs text-slate-500"><time datetime="2026-12-05">5 December 2026</time> · 4 min read</p>
+            <h3 class="font-bold text-lg text-vine-navy mt-2 leading-snug"><a href="/blog/find-a-church-in-south-africa.html" class="hover:text-vine-blue">New to faith or looking for a church? How VerumVine helps you find your spiritual home</a></h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">New in town, new to faith or coming back to church? See how VerumVine helps you find a church near you, watch a service first and get connected.</p>
+            <a href="/blog/find-a-church-in-south-africa.html" class="mt-4 text-sm font-bold text-vine-blue hover:text-vine-navy" aria-label="Read: New to faith or looking for a church? How VerumVine helps you find your spiritual home">Read the article →</a>
+          </article>
+<!--/BLOG_CARDS-->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section id="faq" class="py-20 section-soft scroll-mt-16" aria-labelledby="faq-title">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="text-xs font-bold uppercase tracking-wider text-vine-blue">Questions</span>
+          <h2 id="faq-title" class="text-3xl font-extrabold text-vine-navy mt-1">Frequently asked questions</h2>
+        </div>
+        <div class="space-y-3">
+<!--FAQ_ITEMS-->
+          <details class="faq group bg-white border border-slate-200 rounded-2xl shadow-sm">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer p-5 font-bold text-vine-navy">What is VerumVine?<span class="faq-icon text-vine-blue text-xl leading-none" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 -mt-1 text-slate-700 leading-relaxed">VerumVine is a free Christian community app for South Africa. In one safe place you can watch church services live or later, share prayer requests, join church groups, make Christian friends and find jobs and opportunities from churches, ministries and Christian businesses.</p>
+          </details>
+          <details class="faq group bg-white border border-slate-200 rounded-2xl shadow-sm">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer p-5 font-bold text-vine-navy">Is VerumVine free?<span class="faq-icon text-vine-blue text-xl leading-none" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 -mt-1 text-slate-700 leading-relaxed">Yes. VerumVine is free for every believer and every church. You can choose to support the mission with a once-off or monthly gift, but you never have to.</p>
+          </details>
+          <details class="faq group bg-white border border-slate-200 rounded-2xl shadow-sm">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer p-5 font-bold text-vine-navy">When can I download VerumVine?<span class="faq-icon text-vine-blue text-xl leading-none" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 -mt-1 text-slate-700 leading-relaxed">VerumVine is launching first in South Africa on Android, through Google Play. Join the early access waitlist on this page and we will email you as soon as it is available.</p>
+          </details>
+          <details class="faq group bg-white border border-slate-200 rounded-2xl shadow-sm">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer p-5 font-bold text-vine-navy">Can I watch my church&#x27;s services on VerumVine?<span class="faq-icon text-vine-blue text-xl leading-none" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 -mt-1 text-slate-700 leading-relaxed">Yes. Churches can stream services live from YouTube, Facebook or their own video system, and can connect their YouTube channel so new sermons appear in the app automatically. You can watch live or catch up later.</p>
+          </details>
+          <details class="faq group bg-white border border-slate-200 rounded-2xl shadow-sm">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer p-5 font-bold text-vine-navy">Are prayer requests anonymous?<span class="faq-icon text-vine-blue text-xl leading-none" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 -mt-1 text-slate-700 leading-relaxed">Yes, prayer requests are anonymous by default. You choose who can see each request: everyone on VerumVine, only your church, or only one of your groups. When people pray, you are told that someone prayed for you.</p>
+          </details>
+          <details class="faq group bg-white border border-slate-200 rounded-2xl shadow-sm">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer p-5 font-bold text-vine-navy">Is VerumVine safe for young people?<span class="faq-icon text-vine-blue text-xl leading-none" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 -mt-1 text-slate-700 leading-relaxed">Members must be 13 or older, and Connect, where people meet and message new friends, is only for adults aged 18 and over. Every post, profile and message can be reported, group leaders approve who joins their groups, and content reported by several people is hidden until our team has reviewed it.</p>
+          </details>
+          <details class="faq group bg-white border border-slate-200 rounded-2xl shadow-sm">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer p-5 font-bold text-vine-navy">How can my church join VerumVine?<span class="faq-icon text-vine-blue text-xl leading-none" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 -mt-1 text-slate-700 leading-relaxed">Send us a message using the contact form on this page and choose &#x27;Church or ministry onboarding&#x27;. We will help you set up your church page, share your services and invite your congregation.</p>
+          </details>
+          <details class="faq group bg-white border border-slate-200 rounded-2xl shadow-sm">
+            <summary class="flex justify-between items-center gap-4 cursor-pointer p-5 font-bold text-vine-navy">How do I delete my VerumVine account?<span class="faq-icon text-vine-blue text-xl leading-none" aria-hidden="true">+</span></summary>
+            <p class="px-5 pb-5 -mt-1 text-slate-700 leading-relaxed">In the app, go to Profile and tap Delete my account. If you cannot use the app, use the request form on our Delete your account page.</p>
+          </details>
+<!--/FAQ_ITEMS-->
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT -->
     <section id="contact" class="py-20 section-soft scroll-mt-16">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-10">
@@ -392,6 +642,8 @@
         <span>South Africa</span>
       </div>
       <nav class="flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="Legal">
+        <a href="blog/" class="hover:text-white">Blog</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
         <a href="privacy.html" class="hover:text-white">Privacy Policy</a>
         <a href="terms.html" class="hover:text-white">Terms of Use</a>
         <a href="delete-account.html" class="hover:text-white">Delete your account</a>

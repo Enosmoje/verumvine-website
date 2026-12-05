@@ -81,6 +81,7 @@
     lastFocus?.focus?.();
   }
   $$('[data-open-waitlist]').forEach((b) => b.addEventListener('click', openModal));
+  if (location.hash === '#waitlist' && modal) setTimeout(openModal, 400);
   $$('[data-close-waitlist]').forEach((b) => b.addEventListener('click', closeModal));
   modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) closeModal(); });

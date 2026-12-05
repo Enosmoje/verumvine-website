@@ -97,3 +97,9 @@ body {
 .legal th { @apply text-left bg-sky-50 text-vine-navy font-bold p-2.5 border border-slate-200; }
 .legal td { @apply p-2.5 border border-slate-200 align-top; }
 .legal .table-wrap { @apply overflow-x-auto; }
+
+/* ---------- FAQ ---------- */
+.faq summary { list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq[open] .faq-icon { transform: rotate(45deg); }
+.faq-icon { transition: transform .2s ease; }
