@@ -279,8 +279,8 @@
         + (reduce ? `transform:translateX(${Math.round(f.start * (window.innerWidth - w))}px);` : '');
       const inner = el('div', 'angel-inner');
       const img = (src, cls) => { const i = el('img', cls); i.src = src; i.alt = ''; i.decoding = 'async'; i.loading = 'lazy'; return i; };
-      inner.append(img('assets/angel-wing-left.png', 'wing-l'), img('assets/angel-wing-right.png', 'wing-r'), img('assets/angel-body.png', 'body'));
-      if (f.light) inner.append(img('assets/angel-light.png', 'angel-light'));
+      inner.append(img('/assets/angel-wing-left.png', 'wing-l'), img('/assets/angel-wing-right.png', 'wing-r'), img('/assets/angel-body.png', 'body'));
+      if (f.light) inner.append(img('/assets/angel-light.png', 'angel-light'));
       a.append(inner);
       sky.append(a);
     });
