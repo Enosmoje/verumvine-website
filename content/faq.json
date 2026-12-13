@@ -1,18 +1,34 @@
 [
-  {"q": "What is VerumVine?",
-   "a": "VerumVine is a free Christian community app for South Africa. In one safe place you can watch church services live or later, share prayer requests, join church groups, make Christian friends and find jobs and opportunities from churches, ministries and Christian businesses."},
-  {"q": "Is VerumVine free?",
-   "a": "Yes. VerumVine is free for every believer and every church. You can choose to support the mission with a once-off or monthly gift, but you never have to."},
-  {"q": "When can I download VerumVine?",
-   "a": "VerumVine is launching first in South Africa on Android, through Google Play. Join the early access waitlist on this page and we will email you as soon as it is available."},
-  {"q": "Can I watch my church's services on VerumVine?",
-   "a": "Yes. Churches can stream services live from YouTube, Facebook or their own video system, and can connect their YouTube channel so new sermons appear in the app automatically. You can watch live or catch up later."},
-  {"q": "Are prayer requests anonymous?",
-   "a": "Yes, prayer requests are anonymous by default. You choose who can see each request: everyone on VerumVine, only your church, or only one of your groups. When people pray, you are told that someone prayed for you."},
-  {"q": "Is VerumVine safe for young people?",
-   "a": "Members must be 13 or older, and Connect, where people meet and message new friends, is only for adults aged 18 and over. Every post, profile and message can be reported, group leaders approve who joins their groups, and content reported by several people is hidden until our team has reviewed it."},
-  {"q": "How can my church join VerumVine?",
-   "a": "Send us a message using the contact form on this page and choose 'Church or ministry onboarding'. We will help you set up your church page, share your services and invite your congregation."},
-  {"q": "How do I delete my VerumVine account?",
-   "a": "In the app, go to Profile and tap Delete my account. If you cannot use the app, use the request form on our Delete your account page."}
+  {
+    "q": "What is VerumVine?",
+    "a": "VerumVine is a free Christian community app for South Africa. In one safe place you can watch church services live or later, share prayer requests, join church groups, make Christian friends and find jobs and opportunities from churches, ministries and Christian businesses."
+  },
+  {
+    "q": "Is VerumVine free?",
+    "a": "Yes. VerumVine is free for every believer and every church. You can choose to support the mission with a once-off or monthly gift, but you never have to."
+  },
+  {
+    "q": "How can I start using VerumVine?",
+    "a": "You can use VerumVine today in your browser at app.verumvine.co.za, on your phone or computer, and add it to your home screen like an app. The Android app is coming to Google Play; join the waitlist on this page to be told when it is ready."
+  },
+  {
+    "q": "Can I watch my church's services on VerumVine?",
+    "a": "Yes. Churches can stream services live from YouTube, Facebook or their own video system, and can connect their YouTube channel so new sermons appear in the app automatically. You can watch live or catch up later."
+  },
+  {
+    "q": "Are prayer requests anonymous?",
+    "a": "Yes, prayer requests are anonymous by default. You choose who can see each request: everyone on VerumVine, only your church, or only one of your groups. When people pray, you are told that someone prayed for you."
+  },
+  {
+    "q": "Is VerumVine safe for young people?",
+    "a": "Members must be 13 or older, and Connect, where people meet and message new friends, is only for adults aged 18 and over. Every post, profile and message can be reported, group leaders approve who joins their groups, and content reported by several people is hidden until our team has reviewed it."
+  },
+  {
+    "q": "How can my church join VerumVine?",
+    "a": "Send us a message using the contact form on this page and choose 'Church or ministry onboarding'. We will help you set up your church page, share your services and invite your congregation."
+  },
+  {
+    "q": "How do I delete my VerumVine account?",
+    "a": "In the app, go to Profile and tap Delete my account. If you cannot use the app, use the request form on our Delete your account page."
+  }
 ]
